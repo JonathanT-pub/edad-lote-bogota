@@ -1,0 +1,56 @@
+{
+ "formato": 1,
+ "fecha": "2026-12-03T14:51:21.491Z",
+ "inicio": "2026-12-03T14:38:50.383Z",
+ "prueba": false,
+ "dibujo": "construcciones",
+ "fuentes": {
+  "geometria": "Catastro · Mapa de Referencia (construcciones)",
+  "anios": "Catastro · Mapa de Referencia (tabla Predio) · campo PREVETUSTZ"
+ },
+ "modoPredio": "estadisticas",
+ "origen": [
+  -8248774.2677815715,
+  518204.81197095546
+ ],
+ "escala": 4,
+ "celda": 500,
+ "totales": {
+  "figuras": 2423009,
+  "conAnio": 2419193,
+  "lotes": 841363,
+  "anillos": 2458897,
+  "vertices": 17861391
+ },
+ "archivos": [
+  {
+   "nombre": "datos-1.bin",
+   "figuras": 668890,
+   "anillos": 674782,
+   "vertices": 4462965,
+   "bytes": 11596768
+  },
+  {
+   "nombre": "datos-2.bin",
+   "figuras": 639564,
+   "anillos": 646541,
+   "vertices": 4689151,
+   "bytes": 11651968
+  },
+  {
+   "nombre": "datos-3.bin",
+   "figuras": 622618,
+   "anillos": 635574,
+   "vertices": 4878842,
+   "bytes": 11650194
+  },
+  {
+   "nombre": "datos-4.bin",
+   "figuras": 491937,
+   "anillos": 502000,
+   "vertices": 3830433,
+   "bytes": 8931903
+  }
+ ],
+ "avisos": []
+}
