@@ -2,6 +2,10 @@
 
 Mapa que colorea cada construcción de Bogotá según su año, con información pública de Catastro Distrital. Retoma el ejercicio que Dominic Royé publicó en 2019 para las ciudades de España y aplica su método a toda Bogotá.
 
+**Ver el mapa:** https://jonathant-pub.github.io/edad-lote-bogota/
+
+![Bogotá: edad de las construcciones](vista-previa.png)
+
 ## Cómo funciona
 
 El mapa muestra la ciudad completa y un círculo que se arrastra con el ratón; lo que queda por fuera se atenúa y las cifras del panel se actualizan con lo que cae dentro. También se puede ver toda la ciudad sin círculo. El resultado se descarga como póster en PNG, al estilo de los mapas de Royé, o como tabla por lote en CSV.
@@ -15,6 +19,7 @@ Los datos de toda la ciudad se descargaron una sola vez de los servicios de Cata
 - `index.html`: el mapa.
 - `datos-indice.json`: fecha de preparación, fuentes, totales y lista de archivos de datos.
 - `datos-1.bin`, `datos-2.bin`, …: las construcciones con su año, en un formato comprimido propio (coordenadas a 0,25 m).
+- `vista-previa.png`: imagen que muestran los buscadores y las redes al compartir el enlace.
 
 Para actualizar los datos se abre la página de preparación en Chrome, se deja correr y se suben los archivos que genera con los mismos nombres.
 
