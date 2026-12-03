@@ -2277,9 +2277,17 @@ const Poster = {
         recorte: { x: c.x, y: c.y, r: c.r, rIn: c.r * Math.cos(PI / 128), poligono: Recorte.poligono(c.r, 128) }
       });
     } else {
-      const e = D.ext99, s = S / Math.max(e.x1 - e.x0, e.y1 - e.y0) * 0.98;
-      const T = { s, ox: cx - (e.x0 + e.x1) / 2 * s, oy: cy + (e.y0 + e.y1) / 2 * s };
-      Dibujo.vector(ctx, T, { x0: (0 - T.ox) / s, x1: (W - T.ox) / s, y0: (T.oy - H) / s, y1: T.oy / s }, { minimo: 0.9, destacada });
+      // Zona del mapa entre el subtítulo y los créditos, a la izquierda de la leyenda; lo que sobresale se recorta.
+      const Z = { x0: 180, y0: 470, x1: 2600, y1: H - 180 };
+      const e = D.ext99, s = Math.min((Z.x1 - Z.x0) / (e.x1 - e.x0), (Z.y1 - Z.y0) / (e.y1 - e.y0));
+      const mx = (Z.x0 + Z.x1) / 2, my = (Z.y0 + Z.y1) / 2;
+      const T = { s, ox: mx - (e.x0 + e.x1) / 2 * s, oy: my + (e.y0 + e.y1) / 2 * s };
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(Z.x0, Z.y0, Z.x1 - Z.x0, Z.y1 - Z.y0);
+      ctx.clip();
+      Dibujo.vector(ctx, T, { x0: (Z.x0 - T.ox) / s, x1: (Z.x1 - T.ox) / s, y0: (T.oy - Z.y1) / s, y1: (T.oy - Z.y0) / s }, { minimo: 0.9, destacada });
+      ctx.restore();
     }
     ctx.fillStyle = '#fff';
     ctx.textAlign = 'center';
